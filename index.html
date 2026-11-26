@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M S Tarun | Frontend Developer, Manual &amp; Automation Tester at IBM</title>
+<meta name="description" content="Portfolio of M S Tarun, a Frontend Developer, Manual Tester and Automation Tester at IBM, working with React, TypeScript, Playwright and Python.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b82ff'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070a16;--bg2:#0e1224;--tx:#eef1ff;--mu:#9aa3c7;--bl:#3b82ff;--pu:#8b5cf6;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.1);--nav:rgba(7,10,22,.75);--f1:'Sora',system-ui,sans-serif;--f2:'DM Sans',system-ui,sans-serif}
+[data-theme=light]{--bg:#f4f6ff;--bg2:#e9edfb;--tx:#10142b;--mu:#4b5478;--card:rgba(255,255,255,.75);--bd:rgba(16,20,43,.12);--nav:rgba(244,246,255,.8)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.65 var(--f2);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% 5%,rgba(139,92,246,.22),transparent),radial-gradient(500px 400px at 5% 30%,rgba(59,130,255,.18),transparent)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--bl);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--f1);line-height:1.15}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}section{padding:84px 0}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:12px}.lead{color:var(--mu);max-width:62ch;margin-bottom:36px}
+.glass{background:var(--card);border:1px solid var(--bd);border-radius:18px;backdrop-filter:blur(14px)}
+.grad{background:linear-gradient(90deg,var(--bl),var(--pu));-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:sticky;top:0;z-index:50;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font:800 1.15rem var(--f1);letter-spacing:.04em}
+.links{display:flex;gap:4px;list-style:none;padding:0}.links a{padding:8px 12px;border-radius:999px;font-size:.92rem;color:var(--mu);transition:.2s}
+.links a:hover,.links a.on{color:var(--tx);background:var(--card)}.links a.on{box-shadow:inset 0 0 0 1px var(--bl)}
+.ic{background:var(--card);border:1px solid var(--bd);color:var(--tx);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.05rem}
+.menu{display:none}
+@media(max-width:900px){.menu{display:inline-block}.links{position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px 22px;border-bottom:1px solid var(--bd);display:none}.links.open{display:flex}}
+.hero{padding:70px 0 50px;min-height:calc(100vh - 66px);display:flex;align-items:center}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.photo{order:-1;max-width:320px;margin:0 auto}}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;font-size:.88rem;margin-bottom:22px}
+.ibm{background:#1f70c1;color:#fff;font:800 .8rem var(--f1);letter-spacing:.12em;padding:4px 9px;border-radius:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
+h1{font-size:clamp(2.4rem,6.2vw,4.4rem);font-weight:800;margin-bottom:14px}
+.type{font:500 1.15rem var(--f1);min-height:1.8em;color:var(--bl)}.type::after{content:"|";margin-left:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tag{font-size:1.1rem;margin:14px 0 8px;font-weight:500}.sub{color:var(--mu);max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;border:1px solid var(--bd);transition:.25s;cursor:pointer;font-family:var(--f2);font-size:1rem;color:var(--tx);background:var(--card)}
+.btn.p{background:linear-gradient(90deg,var(--bl),var(--pu));border:0;color:#fff;box-shadow:0 8px 30px rgba(91,110,255,.35)}.btn:hover{transform:translateY(-2px)}
+.soc{display:flex;gap:10px}.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:.25s}.soc a:hover{background:var(--bl);color:#fff}.soc svg{width:20px;height:20px;fill:currentColor}
+.photo{position:relative;aspect-ratio:1;border-radius:28px;padding:6px;background:linear-gradient(135deg,var(--bl),var(--pu));box-shadow:0 0 70px rgba(99,102,241,.4)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:23px;display:block;background:var(--bg2)}
+.photo .chip{position:absolute;left:-14px;bottom:26px;padding:10px 16px;font-size:.85rem;font-weight:700}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:30px}
+.hl{padding:24px;transition:.25s}.hl:hover{transform:translateY(-4px);border-color:var(--bl)}.hl b{display:block;font:700 1.05rem var(--f1);margin:10px 0 4px}.hl span{color:var(--mu);font-size:.93rem}.hl i{font-size:1.7rem;font-style:normal}
+.about p{color:var(--mu);margin-bottom:14px;max-width:70ch}
+.skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.sk{padding:22px;border-top:3px solid var(--c)}.sk h3{font-size:1.05rem;margin-bottom:14px;color:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:10px;font-size:.88rem;background:var(--card);border:1px solid var(--bd);transition:.2s}.chip:hover{border-color:var(--c,var(--bl));transform:translateY(-2px)}.chip img{width:18px;height:18px}
+.tl{position:relative;padding-left:34px}.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--bl),var(--pu))}
+.job{position:relative;padding:24px;margin-bottom:22px}.job::before{content:"";position:absolute;left:-34px;top:30px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--bl);box-shadow:0 0 14px var(--bl)}
+.jh{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.jh h3{font-size:1.15rem}.meta{color:var(--mu);font-size:.9rem}
+details summary{cursor:pointer;margin:14px 0 8px;font-weight:700;color:var(--bl)}details ul{padding-left:20px;color:var(--mu);display:grid;gap:8px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.pj{overflow:hidden;display:flex;flex-direction:column;transition:.3s}.pj:hover{transform:translateY(-6px);border-color:var(--bl)}
+.th{overflow:hidden;aspect-ratio:16/10;background:var(--bg2)}.th svg{width:100%;height:100%;display:block;transition:transform .5s}.pj:hover .th svg{transform:scale(1.08)}
+.pb{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}.pb p{color:var(--mu);font-size:.95rem;flex:1}.pb .btn{padding:9px 18px;font-size:.9rem}
+.ai{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.tool{padding:26px;text-align:center;transition:.3s}.tool:hover{box-shadow:0 0 36px var(--g);border-color:var(--g);transform:translateY(-4px)}.tool img{width:40px;height:40px;margin-bottom:10px}.tool b{font:700 1.05rem var(--f1)}
+.rs{padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}@media(max-width:800px){.rs{grid-template-columns:1fr}}
+.prev{aspect-ratio:3/4;max-height:300px;margin:auto;width:100%;max-width:230px;border-radius:12px;background:#fff;padding:18px;display:grid;gap:7px;align-content:start;box-shadow:0 20px 50px rgba(0,0,0,.4)}.prev i{display:block;height:7px;border-radius:4px;background:#d5daf0}.prev i:first-child{height:14px;width:55%;background:#3b82ff}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px}@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.cl{display:grid;gap:12px;align-content:start}.cl a{display:flex;gap:14px;align-items:center;padding:16px 18px;transition:.25s;word-break:break-word}.cl a:hover{border-color:var(--bl);transform:translateX(4px)}.cl small{display:block;color:var(--mu)}
+form{padding:26px;display:grid;gap:14px}label{font-size:.9rem;font-weight:700;display:grid;gap:6px}
+input,textarea{background:var(--bg2);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;font:inherit;width:100%}input:focus,textarea:focus{outline:2px solid var(--bl);border-color:transparent}
+[aria-invalid=true]{border-color:#ef4444}.err{color:#ef4444;font-size:.82rem;font-weight:400;min-height:1em}
+#st{font-size:.95rem;min-height:1.4em}#st.ok{color:#22c55e}#st.bad{color:#ef4444}
+footer{border-top:1px solid var(--bd);padding:44px 0;text-align:center;background:var(--bg2)}footer .soc{justify-content:center;margin:18px 0}footer p{color:var(--mu);font-size:.9rem}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a href="#home" class="logo">MS <span class="grad">TARUN</span></a>
+<ul class="links" id="links"></ul>
+<div><button class="ic" id="theme" aria-label="Toggle dark and light theme">☾</button> <button class="ic menu" id="mb" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hgrid">
+<div>
+<div class="badge glass"><span class="ibm">IBM</span><span class="dot"></span>Working at IBM</div>
+<h1>Hi, I’m <span class="grad">M S Tarun</span></h1>
+<div class="type" id="type" aria-live="off"></div>
+<p class="tag">Building Digital Experiences. Ensuring Quality. Automating Possibilities.</p>
+<p class="sub">I build responsive React interfaces, test web applications by hand, and write Playwright automation that catches regressions before release.</p>
+<div class="btns"><a class="btn p" href="#projects">View My Projects</a><a class="btn" href="https://drive.google.com/file/d/17nFKrwTQUF4XN5la3KZmRP2fYprya5cB/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Download Resume</a></div>
+<div class="soc" id="soc"></div>
+</div>
+<div class="photo"><img src="mstarun.jpg" alt="Portrait of M S Tarun" width="600" height="600" fetchpriority="high"><div class="chip glass">Frontend · QA · Automation</div></div>
+</div></section>
+
+<section id="about"><div class="wrap about rv">
+<h2>About me</h2>
+<p>I’m M S Tarun, a technology enthusiast currently working at IBM, with experience in Frontend Development, Manual Testing, and Automation Testing.</p>
+<p>I enjoy building responsive and user-friendly web applications, testing application functionality, identifying defects, and developing automation scripts to improve software quality.</p>
+<p>My technical interests include React.js, JavaScript, Python, SQL, Playwright, and AI-powered development tools. I continuously focus on learning new technologies, improving my technical skills, and delivering reliable digital solutions.</p>
+<div class="cards3">
+<div class="hl glass"><i>🖥️</i><b>Frontend Development</b><span>Responsive React and TypeScript interfaces.</span></div>
+<div class="hl glass"><i>🧪</i><b>Manual &amp; Automation Testing</b><span>Defect reporting, regression and Playwright scripts.</span></div>
+<div class="hl glass"><i>🤖</i><b>AI-Powered Development</b><span>Copilot, Claude, ChatGPT and Gemini in my workflow.</span></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap rv"><h2>Technical skills</h2><p class="lead">The tools I use day to day, grouped by what they do.</p><div class="skgrid" id="skills"></div></div></section>
+
+<section id="experience"><div class="wrap rv"><h2>Professional experience</h2><p class="lead">Two roles at IBM India, working on client projects for AT&amp;T.</p><div class="tl" id="jobs"></div></div></section>
+
+<section id="projects"><div class="wrap rv"><h2>Projects</h2><p class="lead">Academic and personal builds. Edit the <code>PROJECTS</code> array in the script to update them.</p><div class="pgrid" id="pj"></div></div></section>
+
+<section id="ai"><div class="wrap rv"><h2>Building Smarter with AI</h2><p class="lead">I leverage AI-powered development tools to improve productivity, accelerate coding workflows, explore solutions, assist with debugging, and enhance technical problem-solving.</p><div class="ai" id="aitools"></div></div></section>
+
+<section id="resume"><div class="wrap rv"><div class="rs glass">
+<div><h2>My Professional Resume</h2><p class="lead" style="margin-bottom:22px">Explore my professional journey, technical expertise, project experience, and career achievements.</p>
+<div class="btns" style="margin:0"><a class="btn p" href="https://drive.google.com/file/d/17nFKrwTQUF4XN5la3KZmRP2fYprya5cB/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View Resume</a><a class="btn" href="https://drive.google.com/uc?export=download&id=17nFKrwTQUF4XN5la3KZmRP2fYprya5cB" target="_blank" rel="noopener noreferrer">Download Resume</a></div></div>
+<div class="prev" aria-hidden="true"><i></i><i style="width:35%"></i><i></i><i></i><i style="width:80%"></i><i style="width:40%;margin-top:8px"></i><i></i><i style="width:70%"></i><i></i></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap rv"><h2>Let’s Connect</h2><p class="lead">I’m always interested in connecting with professionals, exploring new opportunities, and discussing technology, development, and software testing.</p>
+<div class="cgrid"><div class="cl" id="cl"></div>
+<form class="glass" id="f" novalidate>
+<label>Name<input name="name" autocomplete="name" required><span class="err"></span></label>
+<label>Email<input name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+<label>Subject<input name="subject" required><span class="err"></span></label>
+<label>Message<textarea name="message" rows="5" required></textarea><span class="err"></span></label>
+<button class="btn p" type="submit">Send message</button><div id="st" role="status"></div>
+</form></div></div></section>
+</main>
+
+<footer><div class="wrap"><h3>M S Tarun</h3><p>Frontend Developer | Manual Tester | Automation Tester</p><div class="soc" id="fsoc"></div><p>Designed &amp; Developed by M S Tarun</p><p>© 2026 M S Tarun. All Rights Reserved.</p></div></footer>
+
+<script>
+/* ===== EDIT YOUR CONTENT HERE ===== */
+const FORM_ENDPOINT = ""; // Paste a Formspree URL (https://formspree.io/f/xxxx) to send in-page. Empty = opens your email app.
+const ME = {email:"mstarun16@gmail.com",phone:"+91 7760516867",linkedin:"https://www.linkedin.com/in/m-s-tarun-3497b7324",github:"https://github.com/mstarun16",insta:"https://www.instagram.com/m_s_tarun.16"};
+const I = s => `https://cdn.simpleicons.org/${s}`;
+const SKILLS = [
+ ["Frontend Development","#3b82ff",[["HTML5","html5"],["CSS3","css3"],["JavaScript","javascript"],["React.js","react"]]],
+ ["Backend & Database","#8b5cf6",[["Python","python"],["SQL"],["PostgreSQL","postgresql"],["REST API"]]],
+ ["MS Office Tools","#f59e0b",[["Microsoft Excel"],["Microsoft Word"],["Microsoft PowerPoint"]]],
+ ["Developer Tools","#06b6d4",[["Visual Studio Code"],["Jupyter Lab","jupyter"],["Android Studio","androidstudio"]]],
+ ["Testing Tools","#22c55e",[["Playwright","playwright"],["iTrack"],["Jira","jira"]]],
+ ["AI & Generative AI Tools","#ec4899",[["GitHub Copilot","githubcopilot"],["Claude AI","claude"],["ChatGPT"],["Google Gemini","googlegemini"]]]
+];
+const JOBS = [
+ {t:"Application Testing",p:"ADOPT – AT&T",d:"September 2026 – Present",r:[
+  "Analysed application requirements and functional workflows to understand business scenarios and identify test conditions for web application testing.",
+  "Performed manual testing to validate application functionality, identify defects, and ensure the application meets business and technical requirements.",
+  "Identified, documented, and reported defects with detailed steps to reproduce, expected results, and actual results.",
+  "Conducted defect retesting and regression testing to verify bug fixes and ensure existing application functionalities were not impacted by new changes.",
+  "Developed and maintained Playwright automation scripts using JavaScript/TypeScript to automate repetitive test scenarios and improve test coverage.",
+  "Collaborated with developers, QA team members, and business stakeholders to investigate issues, reproduce defects, verify fixes, and support application quality.",
+  "Participated in testing activities, defect discussions, and validation processes to support smooth application releases."],
+  tech:["Manual Testing","Playwright","JavaScript","TypeScript","iTrack","Jira"],open:true},
+ {t:"Frontend Developer",p:"MBIZ – AT&T",d:"October 2025 – September 2026",r:[
+  "Developed and maintained responsive web applications using React.js, TypeScript, HTML, and CSS.",
+  "Built reusable components and contributed to application performance improvements.",
+  "Participated in debugging, issue analysis, code reviews, and validation of application changes.",
+  "Worked closely with team members to deliver features aligned with client and business requirements.",
+  "Participated in the Software Development Life Cycle (SDLC), from requirement analysis through deployment and maintenance.",
+  "Worked in a Scrum environment through planning, daily stand-ups, and team meetings."],
+  tech:["React.js","TypeScript","JavaScript","HTML","CSS","Git"]}
+];
+const BANK=`<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#0b1330"/><rect x="14" y="14" width="86" height="172" rx="10" fill="#131d44"/><rect x="24" y="26" width="50" height="8" rx="4" fill="#3b82ff"/><rect x="24" y="46" width="62" height="6" rx="3" fill="#2a3869"/><rect x="24" y="62" width="56" height="6" rx="3" fill="#2a3869"/><rect x="24" y="78" width="60" height="6" rx="3" fill="#2a3869"/><rect x="112" y="14" width="194" height="62" rx="12" fill="url(#a)"/><text x="126" y="38" fill="#cfe0ff" font-size="10" font-family="sans-serif">Account balance</text><text x="126" y="62" fill="#fff" font-size="20" font-weight="700" font-family="sans-serif">₹ 1,24,500</text><rect x="112" y="86" width="92" height="30" rx="8" fill="#3b82ff"/><text x="158" y="105" fill="#fff" font-size="10" text-anchor="middle" font-family="sans-serif">Transfer</text><rect x="214" y="86" width="92" height="30" rx="8" fill="#1b2650"/><text x="260" y="105" fill="#9aa3c7" font-size="10" text-anchor="middle" font-family="sans-serif">Statements</text><g fill="#1b2650"><rect x="112" y="126" width="194" height="16" rx="5"/><rect x="112" y="148" width="194" height="16" rx="5"/><rect x="112" y="170" width="194" height="16" rx="5"/></g><g fill="#22c55e"><circle cx="124" cy="134" r="4"/><circle cx="124" cy="178" r="4"/></g><circle cx="124" cy="156" r="4" fill="#ef4444"/><defs><linearGradient id="a"><stop stop-color="#3b82ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>`;
+const EXP=`<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#0c1a1c"/><g font-family="sans-serif" font-size="9" fill="#9fc9c4"><rect x="14" y="14" width="92" height="44" rx="10" fill="#12302f"/><text x="24" y="32">Income</text><text x="24" y="50" fill="#34d399" font-size="14" font-weight="700">+ ₹ 60k</text><rect x="114" y="14" width="92" height="44" rx="10" fill="#33201f"/><text x="124" y="32">Expenses</text><text x="124" y="50" fill="#f87171" font-size="14" font-weight="700">− ₹ 32k</text><rect x="214" y="14" width="92" height="44" rx="10" fill="#1f2a44"/><text x="224" y="32">Budget left</text><text x="224" y="50" fill="#60a5fa" font-size="14" font-weight="700">₹ 28k</text></g><rect x="14" y="68" width="190" height="118" rx="12" fill="#112628"/><g fill="#34d399"><rect x="28" y="140" width="16" height="36"/><rect x="54" y="118" width="16" height="58"/><rect x="80" y="130" width="16" height="46"/><rect x="106" y="100" width="16" height="76"/></g><g fill="#f87171"><rect x="146" y="150" width="16" height="26"/><rect x="172" y="134" width="16" height="42"/></g><circle cx="256" cy="106" r="32" fill="none" stroke="#1d3a3a" stroke-width="14"/><circle cx="256" cy="106" r="32" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="110 200" transform="rotate(-90 256 106)"/><circle cx="256" cy="106" r="32" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="50 200" stroke-dashoffset="-110" transform="rotate(-90 256 106)"/><g fill="#12302f"><rect x="214" y="150" width="92" height="10" rx="4"/><rect x="214" y="168" width="92" height="10" rx="4"/></g></svg>`;
+const SAL=`<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#140d2b"/><rect x="14" y="14" width="196" height="126" rx="12" fill="#1d1440"/><g stroke="#2e2260"><path d="M28 40H198M28 70H198M28 100H198"/></g><g fill="#8b5cf6" opacity=".9"><circle cx="46" cy="112" r="3"/><circle cx="64" cy="106" r="3"/><circle cx="80" cy="98" r="3"/><circle cx="98" cy="92" r="3"/><circle cx="116" cy="78" r="3"/><circle cx="134" cy="74" r="3"/><circle cx="152" cy="60" r="3"/><circle cx="170" cy="54" r="3"/><circle cx="186" cy="46" r="3"/></g><path d="M36 118L196 42" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="5 4"/><rect x="220" y="14" width="86" height="126" rx="12" fill="#2a1b5c"/><text x="232" y="38" font-size="9" fill="#c4b5fd" font-family="sans-serif">Predicted salary</text><text x="232" y="64" font-size="20" font-weight="700" fill="#fff" font-family="sans-serif">₹ 8.4L</text><rect x="232" y="82" width="62" height="6" rx="3" fill="#3b2a80"/><rect x="232" y="82" width="42" height="6" rx="3" fill="#22d3ee"/><rect x="232" y="100" width="62" height="6" rx="3" fill="#3b2a80"/><rect x="232" y="100" width="30" height="6" rx="3" fill="#8b5cf6"/><g fill="#6d4fe0"><rect x="14" y="152" width="40" height="34" rx="6"/><rect x="62" y="162" width="40" height="24" rx="6"/><rect x="110" y="146" width="40" height="40" rx="6"/><rect x="158" y="156" width="40" height="30" rx="6"/></g><rect x="220" y="152" width="86" height="34" rx="10" fill="#22d3ee"/><text x="263" y="173" font-size="11" font-weight="700" text-anchor="middle" fill="#06232b" font-family="sans-serif">Predict</text></svg>`;
+const PROJECTS = [
+ {n:"Internet Banking System",d:"A web-based Internet Banking System developed to provide essential online banking functionalities, allowing users to manage banking activities through a user-friendly interface.",tech:["HTML","CSS","JavaScript","PHP","MySQL"],svg:BANK,live:"",repo:""},
+ {n:"Expense Management System",d:"A web-based expense management application designed to help users track income, monitor expenses, manage transactions, and maintain their budgets.",tech:["HTML","CSS","JavaScript","PHP","MySQL"],svg:EXP,live:"",repo:""},
+ {n:"Salary Prediction",d:"A machine learning project developed to predict salary based on factors such as experience, education, and job role. It covers data preprocessing, exploratory data analysis, model development, and prediction.",tech:["Python","Pandas","Scikit-learn","Matplotlib","Google Colab"],svg:SAL,live:"",repo:""}
+]; // live / repo: paste a URL to show "View Project" / "GitHub" buttons that open the real link
+const TOOLS = [["GitHub Copilot","githubcopilot","#3b82ff"],["Claude AI","claude","#d97757"],["ChatGPT","","#10a37f"],["Google Gemini","googlegemini","#8b5cf6"]];
+const NAV = ["Home","About","Skills","Experience","Projects","AI Tools","Resume","Contact"], NAVID = ["home","about","skills","experience","projects","ai","resume","contact"];
+const SVG = {
+ li:'<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2 3.74-2 4 0 4.9 2.6 4.9 6V21h-4v-5c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/></svg>',
+ gh:'<svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 00-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>',
+ ig:'<svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3.5A4.5 4.5 0 1112 16.5a4.5 4.5 0 010-9zm0 2A2.5 2.5 0 1012 14.5a2.5 2.5 0 000-5zM17.2 5.8a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2z"/></svg>',
+ ml:'<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm1.5 2l7.5 5.6L19.5 7z"/></svg>'};
+const $ = s => document.querySelector(s), esc = s => s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ico = (n,s,c) => `<span class="chip" style="--c:${c||"var(--bl)"}">${s?`<img src="${I(s)}" alt="" loading="lazy" onerror="this.remove()">`:""}${esc(n)}</span>`;
+const ext = 'target="_blank" rel="noopener noreferrer"';
+
+$("#links").innerHTML = NAV.map((n,i)=>`<li><a href="#${NAVID[i]}">${n}</a></li>`).join("");
+const socials = `<a class="glass" href="${ME.linkedin}" ${ext} aria-label="LinkedIn">${SVG.li}</a><a class="glass" href="${ME.github}" ${ext} aria-label="GitHub">${SVG.gh}</a><a class="glass" href="${ME.insta}" ${ext} aria-label="Instagram">${SVG.ig}</a>`;
+$("#soc").innerHTML = socials; $("#fsoc").innerHTML = socials + `<a class="glass" href="mailto:${ME.email}" aria-label="Email">${SVG.ml}</a>`;
+$("#skills").innerHTML = SKILLS.map(([t,c,l])=>`<div class="sk glass" style="--c:${c}"><h3>${esc(t)}</h3><div class="chips">${l.map(x=>ico(x[0],x[1],c)).join("")}</div></div>`).join("");
+$("#jobs").innerHTML = JOBS.map(j=>`<article class="job glass"><div class="jh"><span class="ibm">IBM</span><div><h3>${j.t} | IBM India (Client)</h3><div class="meta">${j.d} · Project: ${j.p}</div></div></div><details${j.open?" open":""}><summary>Responsibilities</summary><ul>${j.r.map(r=>`<li>${r}</li>`).join("")}</ul></details><div class="chips">${j.tech.map(t=>ico(t)).join("")}</div></article>`).join("");
+$("#pj").innerHTML = PROJECTS.map(p=>`<article class="pj glass"><div class="th" role="img" aria-label="${esc(p.n)} preview">${p.svg}</div><div class="pb"><h3>${p.n}</h3><p>${p.d}</p><div class="chips">${p.tech.map(t=>ico(t)).join("")}</div><div class="btns" style="margin:4px 0 0">${p.live?`<a class="btn p" href="${p.live}" ${ext}>View Project</a>`:""}${p.repo?`<a class="btn" href="${p.repo}" ${ext}>GitHub</a>`:""}</div></div></article>`).join("");
+$("#aitools").innerHTML = TOOLS.map(([n,s,g])=>`<div class="tool glass" style="--g:${g}">${s?`<img src="${I(s)}" alt="" loading="lazy" onerror="this.remove()">`:""}<br><b>${n}</b></div>`).join("");
+$("#cl").innerHTML = [["Email",ME.email,"mailto:"+ME.email,""],["Phone",ME.phone,"tel:"+ME.phone.replace(/\s/g,""),""],["LinkedIn","m-s-tarun",ME.linkedin,ext],["GitHub","mstarun16",ME.github,ext],["Instagram","@m_s_tarun.16",ME.insta,ext]].map(([a,b,h,e])=>`<a class="glass" href="${h}" ${e}><div><small>${a}</small><b>${b}</b></div></a>`).join("");
+
+/* typing */
+const roles=["Frontend Developer","Manual Tester","Automation Tester"],ty=$("#type");let ri=0,ci=0,del=false;
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){ty.textContent=roles.join(" | ")}else(function tick(){const w=roles[ri];ci+=del?-1:1;ty.textContent=w.slice(0,ci);let d=del?45:85;if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=300}setTimeout(tick,d)})();
+
+/* theme + menu */
+const root=document.documentElement,tb=$("#theme");
+try{const s=localStorage.getItem("theme");if(s)root.dataset.theme=s}catch(e){}
+const sync=()=>tb.textContent=root.dataset.theme==="dark"?"☾":"☀";sync();
+tb.onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",root.dataset.theme)}catch(e){}sync()};
+const mb=$("#mb"),lk=$("#links");mb.onclick=()=>mb.setAttribute("aria-expanded",lk.classList.toggle("open"));
+lk.onclick=e=>{if(e.target.tagName==="A"){lk.classList.remove("open");mb.setAttribute("aria-expanded","false")}};
+
+/* active nav + reveal */
+const as=[...document.querySelectorAll(".links a")];
+const no=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)as.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+NAVID.forEach(i=>{const el=document.getElementById(i);el&&no.observe(el)});
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll(".rv").forEach(el=>ro.observe(el));
+
+/* contact form: real submission only */
+const f=$("#f"),st=$("#st");
+f.onsubmit=async e=>{e.preventDefault();let ok=true;
+ [...f.elements].forEach(el=>{if(!el.name)return;const er=el.parentNode.querySelector(".err");let m="";const v=el.value.trim();
+  if(!v)m="This field is required.";else if(el.name==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))m="Enter a valid email address.";else if(el.name==="message"&&v.length<10)m="Write at least 10 characters.";
+  er.textContent=m;el.setAttribute("aria-invalid",!!m);if(m)ok=false});
+ st.className="";if(!ok){st.textContent="Fix the highlighted fields and try again.";st.className="bad";return}
+ const d=Object.fromEntries(new FormData(f));
+ if(!FORM_ENDPOINT){location.href=`mailto:${ME.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.message+"\n\n— "+d.name+" ("+d.email+")")}`;st.textContent="Opening your email app. Send the draft from there.";return}
+ st.textContent="Sending…";
+ try{const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});
+  if(!r.ok)throw 0;st.textContent="Message sent. I’ll reply by email.";st.className="ok";f.reset()}
+ catch(_){st.textContent="Couldn’t send your message. Email "+ME.email+" directly.";st.className="bad"}};
+</script>
+</body>
+</html>
